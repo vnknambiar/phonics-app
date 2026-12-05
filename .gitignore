@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-ssr
+preview-dist
+*.local
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
