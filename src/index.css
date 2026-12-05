@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+/* Design tokens: the colours and font every screen uses.
+   Use them in classes such as bg-mango, text-ink, font-sans. */
+@theme {
+  --font-sans: "Andika", "Segoe UI", system-ui, sans-serif;
+
+  --color-ink: #24324a; /* text and outlines */
+  --color-sky-top: #7fd3e6; /* morning sky */
+  --color-sky-mid: #bdeef2;
+  --color-sky-low: #fff1d0; /* warm glow near the hills */
+  --color-mango: #ffc93c; /* main buttons */
+  --color-mango-deep: #d99a00;
+  --color-parrot: #2fb36b; /* Mithu */
+  --color-parrot-deep: #1e8a50;
+  --color-leaf: #c4ec84;
+  --color-beak: #ff6b4a;
+  --color-hibiscus: #d9376e;
+  --color-hibiscus-light: #ff7aa8;
+  --color-peacock: #1f7fb8;
+  --color-peacock-light: #4fb3f0;
+  --color-hill-back: #9ad98c;
+  --color-hill-front: #5dbb63;
+}
+
+/* "short" = a phone turned sideways. Lets screens switch to a side-by-side layout. */
+@custom-variant short (@media (orientation: landscape) and (max-height: 520px));
+/* "roomy" = tablets and laptops, where there is space for extra decoration. */
+@custom-variant roomy (@media (min-width: 700px) and (min-height: 600px));
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background: var(--color-sky-top);
+    -webkit-font-smoothing: antialiased;
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 4px solid var(--color-ink);
+    outline-offset: 4px;
+  }
+}
+
+/* Chunky "sticker" letters: coloured fill, ink outline and a solid drop shadow. */
+@utility sticker-text {
+  text-shadow:
+    0.045em 0 0 var(--color-ink),
+    -0.045em 0 0 var(--color-ink),
+    0 0.045em 0 var(--color-ink),
+    0 -0.045em 0 var(--color-ink),
+    0.032em 0.032em 0 var(--color-ink),
+    -0.032em 0.032em 0 var(--color-ink),
+    0.032em -0.032em 0 var(--color-ink),
+    -0.032em -0.032em 0 var(--color-ink),
+    0 0.11em 0 var(--color-ink);
+}
