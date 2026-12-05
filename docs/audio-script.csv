@@ -1,0 +1,162 @@
+id,section,speaker,text,direction,file
+A1,Welcome,Priyanka,Hello! I'm Priyanka.,"Big, warm welcome",public/audio/voice/a1.mp3
+A2,Welcome,Priyanka,"And this is my friend, Mithu the parrot!","Proud, as if pointing to him",public/audio/voice/a2.mp3
+A3,Welcome,Priyanka,Let's smile and spell together!,"Excited, inviting",public/audio/voice/a3.mp3
+A4,Welcome,Priyanka,Tap the big yellow button to play.,Clear and slow; it's an instruction,public/audio/voice/a4.mp3
+A5,Welcome,Priyanka,Let's go!,"Bright, a little burst of energy",public/audio/voice/a5.mp3
+A6,Welcome,Priyanka,Tap the first kite to start.,Clear and encouraging,public/audio/voice/a6.mp3
+A7,Welcome,Priyanka,Tap the house to go back home.,Clear and slow,public/audio/voice/a7.mp3
+B1,Mithu's cheers,Mithu (Priyanka),"Hello, friend!","Chirpy, delighted to be tapped",public/audio/voice/b1.mp3
+B2,Mithu's cheers,Mithu (Priyanka),"Hello, hello!","Parrot-style repeat, playful",public/audio/voice/b2.mp3
+B3,Mithu's cheers,Mithu (Priyanka),Yay!,Short and joyful,public/audio/voice/b3.mp3
+B4,Mithu's cheers,Mithu (Priyanka),Hooray!,Big cheer,public/audio/voice/b4.mp3
+B5,Mithu's cheers,Mithu (Priyanka),Well done!,Proud and happy,public/audio/voice/b5.mp3
+B6,Mithu's cheers,Mithu (Priyanka),You did it!,"Amazed, celebrating",public/audio/voice/b6.mp3
+B7,Mithu's cheers,Mithu (Priyanka),Wow!,Wide-eyed surprise,public/audio/voice/b7.mp3
+B8,Mithu's cheers,Mithu (Priyanka),Let's play!,"Bouncy, can't wait",public/audio/voice/b8.mp3
+C1,Teaching lines,Priyanka,Let's listen.,"Soft, drawing the child in",public/audio/voice/c1.mp3
+C2,Teaching lines,Priyanka,Your turn!,"Encouraging, handing over",public/audio/voice/c2.mp3
+C3,Teaching lines,Priyanka,Tap the speaker to hear it again.,Clear and slow,public/audio/voice/c3.mp3
+C4,Teaching lines,Priyanka,Which one shall we play?,"Curious, inviting a choice",public/audio/voice/c4.mp3
+C5,Teaching lines,Priyanka,This letter says…,Build up and stop; the app plays the sound next,public/audio/voice/c5.mp3
+C6,Teaching lines,Priyanka,Can you find…,"Stop with a rising, curious tone",public/audio/voice/c6.mp3
+C7,Teaching lines,Priyanka,Great listening!,Warm praise,public/audio/voice/c7.mp3
+C8,Teaching lines,Priyanka,Good try! Let's try again.,"Kind and cheerful, never disappointed",public/audio/voice/c8.mp3
+C9,Teaching lines,Priyanka,Let's blend the sounds together.,"Clear, a little slower",public/audio/voice/c9.mp3
+C10,Teaching lines,Priyanka,Time for a little rest. See you soon!,Gentle goodbye,public/audio/voice/c10.mp3
+F1,Map and grown-ups,Priyanka,Pick a kite to play.,Inviting,public/audio/voice/f1.mp3
+F2,Map and grown-ups,Priyanka,That kite is still tied up. Let's finish the one before it first!,"Gentle, encouraging",public/audio/voice/f2.mp3
+F3,Map and grown-ups,Priyanka,That kite is coming soon!,Cheerful promise,public/audio/voice/f3.mp3
+F4,Map and grown-ups,Priyanka,This part is for grown-ups.,Friendly but clear,public/audio/voice/f4.mp3
+G1,Lesson steps,Priyanka,Meet a new sound!,Excited reveal,public/audio/voice/g1.mp3
+G2,Lesson steps,Priyanka,Say it with me!,"Inviting, then pause",public/audio/voice/g2.mp3
+G3,Lesson steps,Priyanka,Now let's do the action.,Playful,public/audio/voice/g3.mp3
+G4,Lesson steps,Priyanka,Story time! Tap the letter when it shines.,Storyteller voice,public/audio/voice/g4.mp3
+G5,Lesson steps,Priyanka,Trace the letter with your finger. Start at the green dot.,Clear and slow,public/audio/voice/g5.mp3
+G6,Lesson steps,Priyanka,Lovely! Now trace it again.,Warm,public/audio/voice/g6.mp3
+G7,Lesson steps,Priyanka,One more time. Just follow the dots.,Encouraging,public/audio/voice/g7.mp3
+G8,Lesson steps,Priyanka,Tap the pictures that start with…,Stop; the app plays the sound next,public/audio/voice/g8.mp3
+G9,Lesson steps,Priyanka,Pop the kites that say…,Stop; the app plays the sound next,public/audio/voice/g9.mp3
+G10,Lesson steps,Priyanka,Mithu is talking in sounds. Which picture is he saying?,"Curious, playful",public/audio/voice/g10.mp3
+G11,Lesson steps,Priyanka,You learned a new sound!,Proud celebration,public/audio/voice/g11.mp3
+G12,Lesson steps,Priyanka,Your kite is flying in the sky!,Joyful,public/audio/voice/g12.mp3
+G13,Lesson steps,Priyanka,Tap the arrow to go on.,Clear and simple,public/audio/voice/g13.mp3
+G14,Lesson steps,Priyanka,Tap the letter to hear it again.,Clear and simple,public/audio/voice/g14.mp3
+G15,Lesson steps,Priyanka,Let's warm up! Tap the kite that says…,Stop; the app plays the sound next,public/audio/voice/g15.mp3
+G16,Lesson steps,Priyanka,Let's read a word! Tap each kite to hear its sound.,"Inviting, clear",public/audio/voice/g16.mp3
+G17,Lesson steps,Priyanka,"Now slide your finger along the arrow, and blend the sounds.",Clear and slow,public/audio/voice/g17.mp3
+G18,Lesson steps,Priyanka,Which picture is it?,Curious,public/audio/voice/g18.mp3
+G19,Lesson steps,Priyanka,Let's build a word! Tap the kites to spell…,Stop; the app says the word next,public/audio/voice/g19.mp3
+G20,Lesson steps,Priyanka,You read it!,Proud and delighted,public/audio/voice/g20.mp3
+G21,Lesson steps,Priyanka,You built it!,Proud and delighted,public/audio/voice/g21.mp3
+Ls1,Letter s,Priyanka,Slide your hand like a snake!,Playful; the app plays the sound after,public/audio/voice/ls1.mp3
+Ls2,Letter s,Priyanka,Sona the snake sat in the sun.,Storyteller voice,public/audio/voice/ls2.mp3
+Ls3,Letter s,Priyanka,"""Sss, sss,"" said Sona, so sleepy.","Make the ""sss"" a real hiss; sleepy at the end",public/audio/voice/ls3.mp3
+Ls4,Letter s,Priyanka,Then Sona saw six sweets!,Surprised and delighted,public/audio/voice/ls4.mp3
+La1,Letter a,Priyanka,"Hold a pretend apple, open wide and take a bite!",Playful; the app plays the sound after,public/audio/voice/la1.mp3
+La2,Letter a,Priyanka,An ant found an apple.,Storyteller voice,public/audio/voice/la2.mp3
+La3,Letter a,Priyanka,The apple was as big as a bus!,Amazed,public/audio/voice/la3.mp3
+La4,Letter a,Priyanka,"Ants, ants, ants came to help.",Busy and cheerful,public/audio/voice/la4.mp3
+Lt1,Letter t,Priyanka,"Tap one finger on your hand, like drops from a tap!",Playful; the app plays the sound after,public/audio/voice/lt1.mp3
+Lt2,Letter t,Priyanka,"Drip, drip went the tap: t, t, t.","Say the last three as crisp, whispered t sounds",public/audio/voice/lt2.mp3
+Lt3,Letter t,Priyanka,Tara put ten tomatoes in a tub.,Storyteller voice,public/audio/voice/lt3.mp3
+Lt4,Letter t,Priyanka,"Time to wash them, Tara!",Cheerful,public/audio/voice/lt4.mp3
+Lp1,Letter p,Priyanka,"Close your hand, then pop your fingers open, like popcorn!",Playful; the app plays the sound after,public/audio/voice/lp1.mp3
+Lp2,Letter p,Priyanka,Papa put popcorn in a pan.,Storyteller voice,public/audio/voice/lp2.mp3
+Lp3,Letter p,Priyanka,"Pop, pop, pop went the popcorn!",Bouncy,public/audio/voice/lp3.mp3
+Lp4,Letter p,Priyanka,Mithu ate a piece. Perfect!,Delighted,public/audio/voice/lp4.mp3
+Li1,Letter i,Priyanka,Scratch your arm. It's so itchy!,Playful; the app plays the sound after,public/audio/voice/li1.mp3
+Li2,Letter i,Priyanka,Inky the insect had an itch.,Storyteller voice,public/audio/voice/li2.mp3
+Li3,Letter i,Priyanka,"Itch, itch, itch on Inky's leg!",Wriggly and funny,public/audio/voice/li3.mp3
+Li4,Letter i,Priyanka,"Inky hid in the grass, still itchy.",Giggly,public/audio/voice/li4.mp3
+Ln1,Letter n,Priyanka,Touch your nose and hum. Can you feel it buzz?,Playful; the app plays the sound after,public/audio/voice/ln1.mp3
+Ln2,Letter n,Priyanka,Nina had a net and a nest.,Storyteller voice,public/audio/voice/ln2.mp3
+Ln3,Letter n,Priyanka,Nine nuts fell in the net.,"Counting, a little dramatic",public/audio/voice/ln3.mp3
+Ln4,Letter n,Priyanka,"""Nice!"" said Nina, with a nod.",Pleased,public/audio/voice/ln4.mp3
+Q1,Kite Festival quiz,Priyanka,It's Kite Festival time! Let's play a game with all our sounds.,"Festive, excited",public/audio/voice/q1.mp3
+Q2,Kite Festival quiz,Priyanka,Which kite says…,Stop; the app plays the sound next,public/audio/voice/q2.mp3
+Q3,Kite Festival quiz,Priyanka,Which picture starts with this letter?,Curious,public/audio/voice/q3.mp3
+Q4,Kite Festival quiz,Priyanka,"Read the word, and find its picture.",Clear and slow,public/audio/voice/q4.mp3
+Q5,Kite Festival quiz,Priyanka,Level one is done! You are a superstar!,Biggest celebration,public/audio/voice/q5.mp3
+D1,Letter sounds,Priyanka,/s/ (short),The hiss at the start of 'sun'; not 'suh' or 'ess'; say it 3 times,public/content/free/audio/sounds/s-short.mp3
+D2,Letter sounds,Priyanka,/s/ (long),"A snake's hiss 'sssss', about 2 seconds; say it 3 times",public/content/free/audio/sounds/s-long.mp3
+D3,Letter sounds,Priyanka,/a/ (short),The 'a' in 'ant'; not 'ay' or 'aah'; say it 3 times,public/content/free/audio/sounds/a-short.mp3
+D4,Letter sounds,Priyanka,/a/ (long),"The same 'a', held about 2 seconds; say it 3 times",public/content/free/audio/sounds/a-long.mp3
+D5,Letter sounds,Priyanka,/t/ (short),"The 't' in 'tap', whispered; not 'tuh' or 'tee'; say it 3 times",public/content/free/audio/sounds/t-short.mp3
+D6,Letter sounds,Priyanka,/p/ (short),"The 'p' in 'pan', a puff of air; not 'puh' or 'pee'; say it 3 times",public/content/free/audio/sounds/p-short.mp3
+D7,Letter sounds,Priyanka,/i/ (short),The 'i' in 'insect'; not 'eye' or 'ee'; say it 3 times,public/content/free/audio/sounds/i-short.mp3
+D8,Letter sounds,Priyanka,/i/ (long),"The same 'i', held about 2 seconds; say it 3 times",public/content/free/audio/sounds/i-long.mp3
+D9,Letter sounds,Priyanka,/n/ (short),"The 'n' in 'net', a short hum; not 'nuh' or 'en'; say it 3 times",public/content/free/audio/sounds/n-short.mp3
+D10,Letter sounds,Priyanka,/n/ (long),'nnnn' hummed about 2 seconds; say it 3 times,public/content/free/audio/sounds/n-long.mp3
+E1,Level 1 words,Priyanka,at,"Whole word, clear, a little slow",public/content/free/audio/words/at.mp3
+E2,Level 1 words,Priyanka,an,"Whole word, clear, a little slow",public/content/free/audio/words/an.mp3
+E3,Level 1 words,Priyanka,in,"Whole word, clear, a little slow",public/content/free/audio/words/in.mp3
+E4,Level 1 words,Priyanka,it,"Whole word, clear, a little slow",public/content/free/audio/words/it.mp3
+E5,Level 1 words,Priyanka,ant,"Whole word, clear, a little slow",public/content/free/audio/words/ant.mp3
+E6,Level 1 words,Priyanka,sat,"Whole word, clear, a little slow",public/content/free/audio/words/sat.mp3
+E7,Level 1 words,Priyanka,pat,"Whole word, clear, a little slow",public/content/free/audio/words/pat.mp3
+E8,Level 1 words,Priyanka,tap,"Whole word, clear, a little slow",public/content/free/audio/words/tap.mp3
+E9,Level 1 words,Priyanka,nap,"Whole word, clear, a little slow",public/content/free/audio/words/nap.mp3
+E10,Level 1 words,Priyanka,pan,"Whole word, clear, a little slow",public/content/free/audio/words/pan.mp3
+E11,Level 1 words,Priyanka,tan,"Whole word, clear, a little slow",public/content/free/audio/words/tan.mp3
+E12,Level 1 words,Priyanka,pin,"Whole word, clear, a little slow",public/content/free/audio/words/pin.mp3
+E13,Level 1 words,Priyanka,tin,"Whole word, clear, a little slow",public/content/free/audio/words/tin.mp3
+E14,Level 1 words,Priyanka,sit,"Whole word, clear, a little slow",public/content/free/audio/words/sit.mp3
+E15,Level 1 words,Priyanka,pit,"Whole word, clear, a little slow",public/content/free/audio/words/pit.mp3
+E16,Level 1 words,Priyanka,sip,"Whole word, clear, a little slow",public/content/free/audio/words/sip.mp3
+E17,Level 1 words,Priyanka,tip,"Whole word, clear, a little slow",public/content/free/audio/words/tip.mp3
+E18,Level 1 words,Priyanka,nip,"Whole word, clear, a little slow",public/content/free/audio/words/nip.mp3
+E19,Level 1 words,Priyanka,tips,"Whole word, clear, a little slow",public/content/free/audio/words/tips.mp3
+E20,Level 1 words,Priyanka,taps,"Whole word, clear, a little slow",public/content/free/audio/words/taps.mp3
+E21,Level 1 words,Priyanka,snap,"Whole word, clear, a little slow",public/content/free/audio/words/snap.mp3
+E22,Level 1 words,Priyanka,spin,"Whole word, clear, a little slow",public/content/free/audio/words/spin.mp3
+E23,Level 1 words,Priyanka,ants,"Whole word, clear, a little slow",public/content/free/audio/words/ants.mp3
+E24,Level 1 words,Priyanka,snip,"Whole word, clear, a little slow",public/content/free/audio/words/snip.mp3
+P1,Picture words,Priyanka,sun,"Whole word, clear, a little slow",public/content/free/audio/words/sun.mp3
+P2,Picture words,Priyanka,sock,"Whole word, clear, a little slow",public/content/free/audio/words/sock.mp3
+P3,Picture words,Priyanka,snake,"Whole word, clear, a little slow",public/content/free/audio/words/snake.mp3
+P4,Picture words,Priyanka,six,"Whole word, clear, a little slow",public/content/free/audio/words/six.mp3
+P5,Picture words,Priyanka,sandwich,"Whole word, clear, a little slow",public/content/free/audio/words/sandwich.mp3
+P6,Picture words,Priyanka,apple,"Whole word, clear, a little slow",public/content/free/audio/words/apple.mp3
+P7,Picture words,Priyanka,anchor,"Whole word, clear, a little slow",public/content/free/audio/words/anchor.mp3
+P8,Picture words,Priyanka,ambulance,"Whole word, clear, a little slow",public/content/free/audio/words/ambulance.mp3
+P9,Picture words,Priyanka,arrow,"Whole word, clear, a little slow",public/content/free/audio/words/arrow.mp3
+P10,Picture words,Priyanka,tiger,"Whole word, clear, a little slow",public/content/free/audio/words/tiger.mp3
+P11,Picture words,Priyanka,tomato,"Whole word, clear, a little slow",public/content/free/audio/words/tomato.mp3
+P12,Picture words,Priyanka,teddy,"Whole word, clear, a little slow",public/content/free/audio/words/teddy.mp3
+P13,Picture words,Priyanka,tent,"Whole word, clear, a little slow",public/content/free/audio/words/tent.mp3
+P14,Picture words,Priyanka,table,"Whole word, clear, a little slow",public/content/free/audio/words/table.mp3
+P15,Picture words,Priyanka,pen,"Whole word, clear, a little slow",public/content/free/audio/words/pen.mp3
+P16,Picture words,Priyanka,pot,"Whole word, clear, a little slow",public/content/free/audio/words/pot.mp3
+P17,Picture words,Priyanka,parrot,"Whole word, clear, a little slow",public/content/free/audio/words/parrot.mp3
+P18,Picture words,Priyanka,panda,"Whole word, clear, a little slow",public/content/free/audio/words/panda.mp3
+P19,Picture words,Priyanka,pumpkin,"Whole word, clear, a little slow",public/content/free/audio/words/pumpkin.mp3
+P20,Picture words,Priyanka,pineapple,"Whole word, clear, a little slow",public/content/free/audio/words/pineapple.mp3
+P21,Picture words,Priyanka,insect,"Whole word, clear, a little slow",public/content/free/audio/words/insect.mp3
+P22,Picture words,Priyanka,ink,"Whole word, clear, a little slow",public/content/free/audio/words/ink.mp3
+P23,Picture words,Priyanka,igloo,"Whole word, clear, a little slow",public/content/free/audio/words/igloo.mp3
+P24,Picture words,Priyanka,itchy,"Whole word, clear, a little slow",public/content/free/audio/words/itchy.mp3
+P25,Picture words,Priyanka,nest,"Whole word, clear, a little slow",public/content/free/audio/words/nest.mp3
+P26,Picture words,Priyanka,net,"Whole word, clear, a little slow",public/content/free/audio/words/net.mp3
+P27,Picture words,Priyanka,nose,"Whole word, clear, a little slow",public/content/free/audio/words/nose.mp3
+P28,Picture words,Priyanka,nut,"Whole word, clear, a little slow",public/content/free/audio/words/nut.mp3
+P29,Picture words,Priyanka,nine,"Whole word, clear, a little slow",public/content/free/audio/words/nine.mp3
+P30,Picture words,Priyanka,ball,"Whole word, clear, a little slow",public/content/free/audio/words/ball.mp3
+P31,Picture words,Priyanka,fish,"Whole word, clear, a little slow",public/content/free/audio/words/fish.mp3
+P32,Picture words,Priyanka,kite,"Whole word, clear, a little slow",public/content/free/audio/words/kite.mp3
+P33,Picture words,Priyanka,banana,"Whole word, clear, a little slow",public/content/free/audio/words/banana.mp3
+P34,Picture words,Priyanka,dog,"Whole word, clear, a little slow",public/content/free/audio/words/dog.mp3
+P35,Picture words,Priyanka,mango,"Whole word, clear, a little slow",public/content/free/audio/words/mango.mp3
+P36,Picture words,Priyanka,lion,"Whole word, clear, a little slow",public/content/free/audio/words/lion.mp3
+P37,Picture words,Priyanka,fan,"Whole word, clear, a little slow",public/content/free/audio/words/fan.mp3
+P38,Picture words,Priyanka,cake,"Whole word, clear, a little slow",public/content/free/audio/words/cake.mp3
+P39,Picture words,Priyanka,cat,"Whole word, clear, a little slow",public/content/free/audio/words/cat.mp3
+P40,Picture words,Priyanka,bus,"Whole word, clear, a little slow",public/content/free/audio/words/bus.mp3
+M1,Mithu Talk,Mithu (Priyanka),s… u… n,"Mithu voice: each sound on its own with a short pause, no ""uh"" (the word ""sun"")",public/content/free/audio/words/sun-sounds.mp3
+M2,Mithu Talk,Mithu (Priyanka),c… a… t,"Mithu voice: each sound on its own with a short pause, no ""uh"" (the word ""cat"")",public/content/free/audio/words/cat-sounds.mp3
+M3,Mithu Talk,Mithu (Priyanka),b… u… s,"Mithu voice: each sound on its own with a short pause, no ""uh"" (the word ""bus"")",public/content/free/audio/words/bus-sounds.mp3
+M4,Mithu Talk,Mithu (Priyanka),p… e… n,"Mithu voice: each sound on its own with a short pause, no ""uh"" (the word ""pen"")",public/content/free/audio/words/pen-sounds.mp3
+M5,Mithu Talk,Mithu (Priyanka),a… n… t,"Mithu voice: each sound on its own with a short pause, no ""uh"" (the word ""ant"")",public/content/free/audio/words/ant-sounds.mp3
+M6,Mithu Talk,Mithu (Priyanka),p… a… n,"Mithu voice: each sound on its own with a short pause, no ""uh"" (the word ""pan"")",public/content/free/audio/words/pan-sounds.mp3
+M7,Mithu Talk,Mithu (Priyanka),t… a… p,"Mithu voice: each sound on its own with a short pause, no ""uh"" (the word ""tap"")",public/content/free/audio/words/tap-sounds.mp3
+M8,Mithu Talk,Mithu (Priyanka),s… o… ck,"Mithu voice: each sound on its own with a short pause, no ""uh"" (the word ""sock"")",public/content/free/audio/words/sock-sounds.mp3
