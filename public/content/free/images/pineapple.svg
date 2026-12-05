@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<path d="M60 40 L48 8 L58 22 L60 2 L64 22 L74 8 Z" fill="#3fae4a"/>
+<path d="M60 40 L36 16 L52 26 Z" fill="#2f8f3a"/><path d="M60 40 L84 16 L68 26 Z" fill="#2f8f3a"/>
+<ellipse cx="60" cy="76" rx="30" ry="38" fill="#ffc93c"/>
+<clipPath id="pc"><ellipse cx="60" cy="76" rx="30" ry="38"/></clipPath><g clip-path="url(#pc)"><path d="M40 52 l6 6 l-6 6 l-6 -6 Z" fill="#e0a100"/><path d="M40 64 l6 6 l-6 6 l-6 -6 Z" fill="#e0a100"/><path d="M40 76 l6 6 l-6 6 l-6 -6 Z" fill="#e0a100"/><path d="M40 88 l6 6 l-6 6 l-6 -6 Z" fill="#e0a100"/><path d="M52 52 l6 6 l-6 6 l-6 -6 Z" fill="#e0a100"/><path d="M52 64 l6 6 l-6 6 l-6 -6 Z" fill="#e0a100"/><path d="M52 76 l6 6 l-6 6 l-6 -6 Z" fill="#e0a100"/><path d="M52 88 l6 6 l-6 6 l-6 -6 Z" fill="#e0a100"/><path d="M64 52 l6 6 l-6 6 l-6 -6 Z" fill="#e0a100"/><path d="M64 64 l6 6 l-6 6 l-6 -6 Z" fill="#e0a100"/><path d="M64 76 l6 6 l-6 6 l-6 -6 Z" fill="#e0a100"/><path d="M64 88 l6 6 l-6 6 l-6 -6 Z" fill="#e0a100"/><path d="M76 52 l6 6 l-6 6 l-6 -6 Z" fill="#e0a100"/><path d="M76 64 l6 6 l-6 6 l-6 -6 Z" fill="#e0a100"/><path d="M76 76 l6 6 l-6 6 l-6 -6 Z" fill="#e0a100"/><path d="M76 88 l6 6 l-6 6 l-6 -6 Z" fill="#e0a100"/></g>
+</svg>

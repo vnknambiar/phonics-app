@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<rect x="62" y="70" width="10" height="50" rx="4" fill="#b56f3a" transform="rotate(25 67 70)"/>
+<clipPath id="nc"><path d="M20 22 C40 10 82 10 92 22 C88 46 76 74 52 80 C34 74 22 48 20 22 Z"/></clipPath>
+<path d="M20 22 C40 10 82 10 92 22 C88 46 76 74 52 80 C34 74 22 48 20 22 Z" fill="#f4fbff" opacity=".9"/>
+<g clip-path="url(#nc)"><path d="M30 20 L20 70" stroke="#9aa6b5" stroke-width="1.5"/><path d="M40 20 L30 70" stroke="#9aa6b5" stroke-width="1.5"/><path d="M50 20 L40 70" stroke="#9aa6b5" stroke-width="1.5"/><path d="M60 20 L50 70" stroke="#9aa6b5" stroke-width="1.5"/><path d="M70 20 L60 70" stroke="#9aa6b5" stroke-width="1.5"/><path d="M80 20 L70 70" stroke="#9aa6b5" stroke-width="1.5"/><path d="M90 20 L80 70" stroke="#9aa6b5" stroke-width="1.5"/><path d="M24 28 H86" stroke="#9aa6b5" stroke-width="1.5"/><path d="M24 38 H86" stroke="#9aa6b5" stroke-width="1.5"/><path d="M24 48 H86" stroke="#9aa6b5" stroke-width="1.5"/><path d="M24 58 H86" stroke="#9aa6b5" stroke-width="1.5"/><path d="M24 68 H86" stroke="#9aa6b5" stroke-width="1.5"/></g>
+<ellipse cx="56" cy="20" rx="37" ry="9" fill="none" stroke="#ff9f43" stroke-width="6"/>
+</svg>

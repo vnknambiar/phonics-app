@@ -1,10 +1,24 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies and build output
 node_modules
 dist
 dist-ssr
 preview-dist
 *.local
-*.log
+
+# Secrets: never commit these
 .env
 .env.*
 !.env.example
+
+# Editor and system files
+.vscode/*
+!.vscode/extensions.json
+.idea
 .DS_Store
+*.suo
+*.sw?

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<circle cx="100.0" cy="62.0" r="15" fill="#c76b1f"/><circle cx="94.64101615137756" cy="82.0" r="15" fill="#c76b1f"/><circle cx="80.0" cy="96.64101615137754" r="15" fill="#c76b1f"/><circle cx="60.0" cy="102.0" r="15" fill="#c76b1f"/><circle cx="40.00000000000001" cy="96.64101615137756" r="15" fill="#c76b1f"/><circle cx="25.35898384862245" cy="82.0" r="15" fill="#c76b1f"/><circle cx="20.0" cy="62.00000000000001" r="15" fill="#c76b1f"/><circle cx="25.358983848622444" cy="42.000000000000014" r="15" fill="#c76b1f"/><circle cx="39.999999999999986" cy="27.358983848622465" r="15" fill="#c76b1f"/><circle cx="59.99999999999999" cy="22.0" r="15" fill="#c76b1f"/><circle cx="80.0" cy="27.358983848622458" r="15" fill="#c76b1f"/><circle cx="94.64101615137753" cy="41.999999999999986" r="15" fill="#c76b1f"/><circle cx="60" cy="62" r="38" fill="#c76b1f"/>
+<circle cx="60" cy="62" r="29" fill="#ffc66b"/>
+<ellipse cx="60" cy="76" rx="16" ry="11" fill="#fff1d6"/>
+<circle cx="49" cy="58" r="4.5" fill="#24324a"/><circle cx="47.425" cy="56.425" r="1.575" fill="#fff"/><circle cx="71" cy="58" r="4.5" fill="#24324a"/><circle cx="69.425" cy="56.425" r="1.575" fill="#fff"/>
+<path d="M54 70 L66 70 L60 76 Z" fill="#7a3f12"/>
+<path d="M60 76 V80 M53 82 Q60 86 67 82" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

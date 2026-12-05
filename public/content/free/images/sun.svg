@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<rect x="56" y="6" width="8" height="18" rx="4" fill="#ffb020" transform="rotate(0 60 60)"/><rect x="56" y="6" width="8" height="18" rx="4" fill="#ffb020" transform="rotate(45 60 60)"/><rect x="56" y="6" width="8" height="18" rx="4" fill="#ffb020" transform="rotate(90 60 60)"/><rect x="56" y="6" width="8" height="18" rx="4" fill="#ffb020" transform="rotate(135 60 60)"/><rect x="56" y="6" width="8" height="18" rx="4" fill="#ffb020" transform="rotate(180 60 60)"/><rect x="56" y="6" width="8" height="18" rx="4" fill="#ffb020" transform="rotate(225 60 60)"/><rect x="56" y="6" width="8" height="18" rx="4" fill="#ffb020" transform="rotate(270 60 60)"/><rect x="56" y="6" width="8" height="18" rx="4" fill="#ffb020" transform="rotate(315 60 60)"/>
+<circle cx="60" cy="60" r="28" fill="#ffc93c"/>
+<circle cx="50" cy="56" r="3.6" fill="#24324a"/><circle cx="70" cy="56" r="3.6" fill="#24324a"/>
+<ellipse cx="44" cy="66" rx="5" ry="3" fill="#ff8fb1" opacity=".8"/><ellipse cx="76" cy="66" rx="5" ry="3" fill="#ff8fb1" opacity=".8"/>
+<path d="M50 67 Q60 76 70 67" fill="none" stroke="#24324a" stroke-width="3.6" stroke-linecap="round"/>
+</svg>
