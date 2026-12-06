@@ -3,6 +3,15 @@
 A record of choices made while building Smile and Spell with Priyanka, newest first.
 Each entry gives the date, the decision and the reason.
 
+## 2026-12-06: All of Priyanka's recordings, and "Group 1"
+
+| Decision | Reason |
+| --- | --- |
+| All 161 clips are now Priyanka's recordings from the updated script, replacing the 2026-12-05 first takes and every stand-in. | She recorded the full updated script (Sections A to Q). |
+| Mithu's lines (B1-B8, M1-M8) are her recordings raised 5 semitones, voice and tone together, so he sounds squeaky and cartoon-like. | Owner asked for a higher, cartoon voice for Mithu. |
+| "Level 1" is now "Group 1" everywhere children and parents see it. Seven groups make up Level 1; paid content is Groups 2 to 7. Page addresses (#/level-1/...) and code names are unchanged. | Owner's terminology. Addresses stay the same so saved links and progress keep working. |
+| Q5 now reads "Group one is done!" but her recording still says "Level one". It needs re-recording. | The rename came after the recording. |
+
 ## 2026-12-05: Priyanka's first recordings
 
 | Decision | Reason |

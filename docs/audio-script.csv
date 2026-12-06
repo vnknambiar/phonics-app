@@ -77,7 +77,7 @@ Q1,Kite Festival quiz,Priyanka,It's Kite Festival time! Let's play a game with a
 Q2,Kite Festival quiz,Priyanka,Which kite says…,Stop; the app plays the sound next,public/audio/voice/q2.mp3
 Q3,Kite Festival quiz,Priyanka,Which picture starts with this letter?,Curious,public/audio/voice/q3.mp3
 Q4,Kite Festival quiz,Priyanka,"Read the word, and find its picture.",Clear and slow,public/audio/voice/q4.mp3
-Q5,Kite Festival quiz,Priyanka,Level one is done! You are a superstar!,Biggest celebration,public/audio/voice/q5.mp3
+Q5,Kite Festival quiz,Priyanka,Group one is done! You are a superstar!,Biggest celebration,public/audio/voice/q5.mp3
 D1,Letter sounds,Priyanka,/s/ (short),The hiss at the start of 'sun'; not 'suh' or 'ess'; say it 3 times,public/content/free/audio/sounds/s-short.mp3
 D2,Letter sounds,Priyanka,/s/ (long),"A snake's hiss 'sssss', about 2 seconds; say it 3 times",public/content/free/audio/sounds/s-long.mp3
 D3,Letter sounds,Priyanka,/a/ (short),The 'a' in 'ant'; not 'ay' or 'aah'; say it 3 times,public/content/free/audio/sounds/a-short.mp3
@@ -88,30 +88,30 @@ D7,Letter sounds,Priyanka,/i/ (short),The 'i' in 'insect'; not 'eye' or 'ee'; sa
 D8,Letter sounds,Priyanka,/i/ (long),"The same 'i', held about 2 seconds; say it 3 times",public/content/free/audio/sounds/i-long.mp3
 D9,Letter sounds,Priyanka,/n/ (short),"The 'n' in 'net', a short hum; not 'nuh' or 'en'; say it 3 times",public/content/free/audio/sounds/n-short.mp3
 D10,Letter sounds,Priyanka,/n/ (long),'nnnn' hummed about 2 seconds; say it 3 times,public/content/free/audio/sounds/n-long.mp3
-E1,Level 1 words,Priyanka,at,"Whole word, clear, a little slow",public/content/free/audio/words/at.mp3
-E2,Level 1 words,Priyanka,an,"Whole word, clear, a little slow",public/content/free/audio/words/an.mp3
-E3,Level 1 words,Priyanka,in,"Whole word, clear, a little slow",public/content/free/audio/words/in.mp3
-E4,Level 1 words,Priyanka,it,"Whole word, clear, a little slow",public/content/free/audio/words/it.mp3
-E5,Level 1 words,Priyanka,ant,"Whole word, clear, a little slow",public/content/free/audio/words/ant.mp3
-E6,Level 1 words,Priyanka,sat,"Whole word, clear, a little slow",public/content/free/audio/words/sat.mp3
-E7,Level 1 words,Priyanka,pat,"Whole word, clear, a little slow",public/content/free/audio/words/pat.mp3
-E8,Level 1 words,Priyanka,tap,"Whole word, clear, a little slow",public/content/free/audio/words/tap.mp3
-E9,Level 1 words,Priyanka,nap,"Whole word, clear, a little slow",public/content/free/audio/words/nap.mp3
-E10,Level 1 words,Priyanka,pan,"Whole word, clear, a little slow",public/content/free/audio/words/pan.mp3
-E11,Level 1 words,Priyanka,tan,"Whole word, clear, a little slow",public/content/free/audio/words/tan.mp3
-E12,Level 1 words,Priyanka,pin,"Whole word, clear, a little slow",public/content/free/audio/words/pin.mp3
-E13,Level 1 words,Priyanka,tin,"Whole word, clear, a little slow",public/content/free/audio/words/tin.mp3
-E14,Level 1 words,Priyanka,sit,"Whole word, clear, a little slow",public/content/free/audio/words/sit.mp3
-E15,Level 1 words,Priyanka,pit,"Whole word, clear, a little slow",public/content/free/audio/words/pit.mp3
-E16,Level 1 words,Priyanka,sip,"Whole word, clear, a little slow",public/content/free/audio/words/sip.mp3
-E17,Level 1 words,Priyanka,tip,"Whole word, clear, a little slow",public/content/free/audio/words/tip.mp3
-E18,Level 1 words,Priyanka,nip,"Whole word, clear, a little slow",public/content/free/audio/words/nip.mp3
-E19,Level 1 words,Priyanka,tips,"Whole word, clear, a little slow",public/content/free/audio/words/tips.mp3
-E20,Level 1 words,Priyanka,taps,"Whole word, clear, a little slow",public/content/free/audio/words/taps.mp3
-E21,Level 1 words,Priyanka,snap,"Whole word, clear, a little slow",public/content/free/audio/words/snap.mp3
-E22,Level 1 words,Priyanka,spin,"Whole word, clear, a little slow",public/content/free/audio/words/spin.mp3
-E23,Level 1 words,Priyanka,ants,"Whole word, clear, a little slow",public/content/free/audio/words/ants.mp3
-E24,Level 1 words,Priyanka,snip,"Whole word, clear, a little slow",public/content/free/audio/words/snip.mp3
+E1,Group 1 words,Priyanka,at,"Whole word, clear, a little slow",public/content/free/audio/words/at.mp3
+E2,Group 1 words,Priyanka,an,"Whole word, clear, a little slow",public/content/free/audio/words/an.mp3
+E3,Group 1 words,Priyanka,in,"Whole word, clear, a little slow",public/content/free/audio/words/in.mp3
+E4,Group 1 words,Priyanka,it,"Whole word, clear, a little slow",public/content/free/audio/words/it.mp3
+E5,Group 1 words,Priyanka,ant,"Whole word, clear, a little slow",public/content/free/audio/words/ant.mp3
+E6,Group 1 words,Priyanka,sat,"Whole word, clear, a little slow",public/content/free/audio/words/sat.mp3
+E7,Group 1 words,Priyanka,pat,"Whole word, clear, a little slow",public/content/free/audio/words/pat.mp3
+E8,Group 1 words,Priyanka,tap,"Whole word, clear, a little slow",public/content/free/audio/words/tap.mp3
+E9,Group 1 words,Priyanka,nap,"Whole word, clear, a little slow",public/content/free/audio/words/nap.mp3
+E10,Group 1 words,Priyanka,pan,"Whole word, clear, a little slow",public/content/free/audio/words/pan.mp3
+E11,Group 1 words,Priyanka,tan,"Whole word, clear, a little slow",public/content/free/audio/words/tan.mp3
+E12,Group 1 words,Priyanka,pin,"Whole word, clear, a little slow",public/content/free/audio/words/pin.mp3
+E13,Group 1 words,Priyanka,tin,"Whole word, clear, a little slow",public/content/free/audio/words/tin.mp3
+E14,Group 1 words,Priyanka,sit,"Whole word, clear, a little slow",public/content/free/audio/words/sit.mp3
+E15,Group 1 words,Priyanka,pit,"Whole word, clear, a little slow",public/content/free/audio/words/pit.mp3
+E16,Group 1 words,Priyanka,sip,"Whole word, clear, a little slow",public/content/free/audio/words/sip.mp3
+E17,Group 1 words,Priyanka,tip,"Whole word, clear, a little slow",public/content/free/audio/words/tip.mp3
+E18,Group 1 words,Priyanka,nip,"Whole word, clear, a little slow",public/content/free/audio/words/nip.mp3
+E19,Group 1 words,Priyanka,tips,"Whole word, clear, a little slow",public/content/free/audio/words/tips.mp3
+E20,Group 1 words,Priyanka,taps,"Whole word, clear, a little slow",public/content/free/audio/words/taps.mp3
+E21,Group 1 words,Priyanka,snap,"Whole word, clear, a little slow",public/content/free/audio/words/snap.mp3
+E22,Group 1 words,Priyanka,spin,"Whole word, clear, a little slow",public/content/free/audio/words/spin.mp3
+E23,Group 1 words,Priyanka,ants,"Whole word, clear, a little slow",public/content/free/audio/words/ants.mp3
+E24,Group 1 words,Priyanka,snip,"Whole word, clear, a little slow",public/content/free/audio/words/snip.mp3
 P1,Picture words,Priyanka,sun,"Whole word, clear, a little slow",public/content/free/audio/words/sun.mp3
 P2,Picture words,Priyanka,sock,"Whole word, clear, a little slow",public/content/free/audio/words/sock.mp3
 P3,Picture words,Priyanka,snake,"Whole word, clear, a little slow",public/content/free/audio/words/snake.mp3

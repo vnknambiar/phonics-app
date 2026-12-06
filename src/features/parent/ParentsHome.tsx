@@ -8,7 +8,7 @@ import { ParentalGate } from '../auth/ParentalGate'
 const card = 'mt-4 rounded-3xl bg-white p-5 shadow-[0_4px_0_rgba(36,50,74,0.08)]'
 
 /**
- * The parents' area. For now it shows Level 1 progress on this device,
+ * The parents' area. For now it shows Group 1 progress on this device,
  * which letters to practise after the quiz, and lets a grown-up open
  * everything or start again. Accounts, child profiles, reports and the
  * subscription arrive in Phases 4 to 7.
@@ -45,7 +45,7 @@ export function ParentsHome() {
         <p className="mt-1 text-lg">Progress is saved on this device only, for now.</p>
 
         <section className={`${card} mt-6`}>
-          <h2 className="text-xl font-bold">Level 1: s, a, t, p, i, n</h2>
+          <h2 className="text-xl font-bold">Group 1: s, a, t, p, i, n</h2>
           <ul className="mt-3 grid grid-cols-2 gap-2 text-lg sm:grid-cols-3">
             {LEVEL_1.map(({ letter }) => (
               <li key={letter} className="flex items-center gap-2">
@@ -75,20 +75,20 @@ export function ParentsHome() {
             onClick={openEverything}
             className="mt-3 rounded-full border-2 border-peacock px-5 py-2.5 text-lg font-bold text-peacock"
           >
-            Open all of Level 1
+            Open all of Group 1
           </button>
           <button
             type="button"
             onClick={startAgain}
             className="mt-3 ml-0 block rounded-full border-2 border-hibiscus px-5 py-2.5 text-lg font-bold text-hibiscus"
           >
-            {confirming ? 'Tap again to clear all progress' : 'Start Level 1 again'}
+            {confirming ? 'Tap again to clear all progress' : 'Start Group 1 again'}
           </button>
         </section>
 
         <section className={card}>
           <h2 className="text-xl font-bold">Coming later</h2>
-          <p className="mt-2 text-lg">Sign-in, child profiles, progress reports and the subscription for Levels 2 to 7.</p>
+          <p className="mt-2 text-lg">Sign-in, child profiles, progress reports and the subscription for Groups 2 to 7.</p>
         </section>
 
         <button

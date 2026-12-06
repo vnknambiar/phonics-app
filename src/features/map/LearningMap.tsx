@@ -18,7 +18,7 @@ import { MapKite } from './MapKite'
 const UPRIGHT = [[26, 90], [72, 76], [28, 62], [72, 48], [28, 34], [72, 20], [50, 6]]
 const SIDEWAYS = [[7, 74], [21, 36], [35, 74], [49, 36], [63, 74], [77, 36], [92, 60]]
 
-/** The Level 1 map: six letter kites and the Kite Festival quiz. */
+/** The Group 1 map: six letter kites and the Kite Festival quiz. */
 export function LearningMap() {
   const navigate = useNavigate()
   const voice = useVoice()
@@ -55,7 +55,7 @@ export function LearningMap() {
           <HomeIcon className="size-9" />
         </RoundButton>
         <h1 className="rounded-full bg-white/85 px-5 py-1.5 text-xl font-bold text-ink shadow-[0_4px_0_rgba(36,50,74,0.12)]">
-          Level 1
+          Group 1
         </h1>
         <button
           type="button"
@@ -68,7 +68,7 @@ export function LearningMap() {
       </header>
 
       {/* The play area, kept clear of the header and the hills. */}
-      <section aria-label="Level 1 kites" className="absolute inset-x-[4%] top-[15%] bottom-[9%] z-10 short:top-[20%] short:bottom-[12%]">
+      <section aria-label="Group 1 kites" className="absolute inset-x-[4%] top-[15%] bottom-[9%] z-10 short:top-[20%] short:bottom-[12%]">
         <svg viewBox="0 0 100 100" preserveAspectRatio="none" className="absolute inset-0 size-full" aria-hidden="true">
           <polyline
             points={stringPath}

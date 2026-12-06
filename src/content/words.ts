@@ -10,7 +10,7 @@ export interface WordEntry {
   section: string
 }
 
-/** Words children read and build in Level 1, using only s, a, t, p, i and n. */
+/** Words children read and build in Group 1, using only s, a, t, p, i and n. */
 const READING_WORDS = [
   'at', 'an', 'in', 'it', 'ant', 'sat', 'pat', 'tap', 'nap', 'pan', 'tan', 'pin', 'tin',
   'sit', 'pit', 'sip', 'tip', 'nip', 'tips', 'taps', 'snap', 'spin', 'ants', 'snip',
@@ -35,7 +35,7 @@ export function hasPicture(word: string): boolean {
 }
 
 export const WORDS: WordEntry[] = [
-  ...READING_WORDS.map((word, i) => ({ code: `E${i + 1}`, word, section: 'Level 1 words' })),
+  ...READING_WORDS.map((word, i) => ({ code: `E${i + 1}`, word, section: 'Group 1 words' })),
   ...PICTURE_WORDS.map((word, i) => ({ code: `P${i + 1}`, word, section: 'Picture words' })),
 ]
 

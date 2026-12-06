@@ -21,7 +21,7 @@ describe('Welcome page', () => {
   it('opens the learning map when Play is tapped', async () => {
     renderAt('/')
     fireEvent.click(screen.getByRole('button', { name: "Let's play" }))
-    expect(await screen.findByRole('heading', { name: 'Level 1' }, { timeout: 3000 })).toBeInTheDocument()
+    expect(await screen.findByRole('heading', { name: 'Group 1' }, { timeout: 3000 })).toBeInTheDocument()
   })
 
   it('sends unknown addresses back to the welcome page', () => {

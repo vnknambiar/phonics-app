@@ -2,7 +2,7 @@
 
 A phonics app that teaches children aged 3 to 7 to hear, read and blend English letter sounds.
 
-Current stage: **all of Level 1 is playable**: welcome screen, learning map, parental gate, the six letters s, a, t, p, i, n and the Kite Festival quiz. The voice is a stand-in until Priyanka's recordings arrive.
+Current stage: **all of Group 1 is playable**: welcome screen, learning map, parental gate, the six letters s, a, t, p, i, n and the Kite Festival quiz. Every line is spoken by Priyanka.
 
 ## See it on your own computer
 
@@ -47,11 +47,11 @@ From now on, every change that reaches the `main` branch is published automatica
   7. Word play: for s and a, Mithu says a word in sounds and you pick the picture. From t, tap each letter kite, slide along the arrow to blend the word, then spell a word by tapping kites.
   8. Reward: the letter's kite flies up and joins the welcome screen sky.
 - **Kite Festival quiz:** once all six letters are done, the star kite at the top of the map opens a 10-question quiz and a certificate.
-- **Grown-ups button** (top right of the map): answer the times-table question to open the parents' area. There you can see progress and quiz results, **open all of Level 1** to try any part, or start again.
+- **Grown-ups button** (top right of the map): answer the times-table question to open the parents' area. There you can see progress and quiz results, **open all of Group 1** to try any part, or start again.
 
 The yellow arrow appears when a step is finished. If you hear no voice, check the phone isn't on silent. On iPhone and iPad, the ring/silent switch also mutes web sounds.
 
-The voice is a stand-in made with the Kokoro voice model. Letter sounds are approximate; Priyanka's recordings will replace every clip file by file.
+Every clip is a recording by Priyanka. Mithu's lines are her recordings raised in pitch (5 semitones) so he sounds like a squeaky cartoon parrot.
 
 ## Commands
 
@@ -75,7 +75,7 @@ Each clip in `docs/audio-script.csv` has a code (A1, D2, Ls3…) and a file path
 src/
   app/              list of screens (routes) and the router
   components/       shared pieces: Mithu, buttons, captions, sky, kites, pictures, icons
-  content/          Level 1 lessons, every spoken line, sounds and words
+  content/          Group 1 lessons, every spoken line, sounds and words
   features/
     welcome/        the welcome screen and its bouncy title
     map/            the learning map with the six letter kites and the quiz kite
@@ -89,8 +89,8 @@ src/
   lib/              audio player, voice, progress saving, sound effects
   test/             test setup
 public/
-  audio/voice/      spoken lines (stand-ins for now)
-  content/free/     Level 1 letter sounds, words and pictures (free for everyone)
+  audio/voice/      spoken lines (Priyanka's recordings)
+  content/free/     Group 1 letter sounds, words and pictures (free for everyone)
 scripts/            recording-script export and stand-in voice maker
 docs/               DECISIONS.md and audio-script.csv
 .github/workflows/  the automatic publish to GitHub Pages

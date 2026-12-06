@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0 (2026-12-06)
+
+- Every spoken line is now Priyanka's own recording (161 clips); no stand-in voice left.
+- Mithu sounds higher and squeakier, like a cartoon parrot.
+- "Level 1" is now called "Group 1" on the map, the certificate and in the parents' area.
+
 ## 0.3.1 (2026-12-05)
 
 - First real recordings: Priyanka's voice for the welcome lines, Mithu's cheers, the teaching lines, all Level 1 letter sounds and 18 reading words (53 clips).

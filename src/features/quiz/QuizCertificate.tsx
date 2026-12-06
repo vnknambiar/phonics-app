@@ -13,7 +13,7 @@ type QuizCertificateProps = {
   cheer: () => Promise<boolean>
 }
 
-/** The end of Level 1: all six kites fly together and the child gets a certificate. */
+/** The end of Group 1: all six kites fly together and the child gets a certificate. */
 export function QuizCertificate({ say, cheer }: QuizCertificateProps) {
   const navigate = useNavigate()
 
@@ -56,7 +56,7 @@ export function QuizCertificate({ say, cheer }: QuizCertificateProps) {
         transition={{ delay: 1, type: 'spring', stiffness: 200, damping: 14 }}
         className="rounded-[2rem] border-8 border-mango bg-white px-6 py-4 text-center text-ink shadow-[0_6px_0_rgba(36,50,74,0.15)]"
       >
-        <h2 className="text-[clamp(1.8rem,7vw,2.8rem)] leading-tight font-bold">Level 1 done!</h2>
+        <h2 className="text-[clamp(1.8rem,7vw,2.8rem)] leading-tight font-bold">Group 1 done!</h2>
         <p className="text-[clamp(1.1rem,4.5vw,1.5rem)] font-bold text-hibiscus">Kite Festival champion</p>
         <p className="mt-1 text-[clamp(1.4rem,6vw,2.2rem)] font-bold tracking-wide">s a t p i n</p>
       </motion.section>

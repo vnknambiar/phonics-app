@@ -77,7 +77,7 @@ export const VOICE = {
   quizWhichKite: { code: 'Q2', section: 'Kite Festival quiz', speaker: P, text: 'Which kite says…', direction: 'Stop; the app plays the sound next' },
   quizStartsWith: { code: 'Q3', section: 'Kite Festival quiz', speaker: P, text: 'Which picture starts with this letter?', direction: 'Curious' },
   quizReadFind: { code: 'Q4', section: 'Kite Festival quiz', speaker: P, text: 'Read the word, and find its picture.', direction: 'Clear and slow' },
-  quizDone: { code: 'Q5', section: 'Kite Festival quiz', speaker: P, text: 'Level one is done! You are a superstar!', direction: 'Biggest celebration' },
+  quizDone: { code: 'Q5', section: 'Kite Festival quiz', speaker: P, text: 'Group one is done! You are a superstar!', direction: 'Biggest celebration' },
 } as const satisfies Record<string, VoiceLine>
 
 export type VoiceId = keyof typeof VOICE
